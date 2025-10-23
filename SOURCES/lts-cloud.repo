@@ -1,0 +1,209 @@
+[lts]
+name=CIQ Rocky Linux 8.10 LTS
+baseurl=$baseurl1$cloudcontentdir$product/rocky-lts-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-lts-8.10.$basearch
+gpgcheck=1
+enabled=1
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CIQ
+
+# Rocky-BaseOS.repo
+
+[baseos]
+name=Rocky Linux 8.10 - BaseOS
+baseurl=$baseurl1$cloudcontentdir$product/rocky-baseos-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-baseos-8.10.$basearch
+gpgcheck=1
+enabled=1
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-AppStream.repo
+
+[appstream]
+name=Rocky Linux 8.10 - AppStream
+baseurl=$baseurl1$cloudcontentdir$product/rocky-appstream-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-appstream-8.10.$basearch
+gpgcheck=1
+enabled=1
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-PowerTools.repo
+
+[powertools]
+name=Rocky Linux 8.10 - PowerTools
+baseurl=$baseurl1$cloudcontentdir$product/rocky-powertools-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-powertools-8.10.$basearch
+gpgcheck=1
+enabled=0
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-Extras.repo
+
+[extras]
+name=Rocky Linux 8.10 - Extras
+baseurl=$baseurl1$cloudcontentdir$product/rocky-extras-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-extras-8.10.$basearch
+gpgcheck=1
+enabled=1
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-HighAvailability.repo
+
+[ha]
+name=Rocky Linux 8.10 - HighAvailability
+baseurl=$baseurl1$cloudcontentdir$product/rocky-highavailability-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-highavailability-8.10.$basearch
+gpgcheck=1
+enabled=0
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-ResilientStorage.repo
+
+[resilient-storage]
+name=Rocky Linux 8.10 - ResilientStorage
+baseurl=$baseurl1$cloudcontentdir$product/rocky-resilientstorage-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-resilientstorage-8.10.$basearch
+gpgcheck=1
+enabled=0
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-RT.repo
+
+[rt]
+name=Rocky Linux 8.10 - Realtime
+baseurl=$baseurl1$cloudcontentdir$product/rocky-rt-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-rt-8.10.$basearch
+gpgcheck=1
+enabled=0
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-NFV.repo
+
+[nfv]
+name=Rocky Linux 8.10 - NFV
+baseurl=$baseurl1$cloudcontentdir$product/rocky-nfv-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-nfv-8.10.$basearch
+gpgcheck=1
+enabled=0
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-Debuginfo.repo
+
+[lts-debuginfo]
+name=CIQ Rocky Linux 8.10 LTS - Debuginfo
+baseurl=$baseurl1$cloudcontentdir$product/rocky-lts-8.10.$basearch-debug,$baseurl2$cloudcontentdir$product/rocky-lts-8.10.$basearch-debug
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CIQ
+
+[baseos-debuginfo]
+name=Rocky Linux 8.10 - BaseOS - Debuginfo
+baseurl=$baseurl1$cloudcontentdir$product/rocky-baseos-debug-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-baseos-debug-8.10.$basearch
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[appstream-debuginfo]
+name=Rocky Linux 8.10 - AppStream - Debuginfo
+baseurl=$baseurl1$cloudcontentdir$product/rocky-appstream-debug-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-appstream-debug-8.10.$basearch
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[ha-debuginfo]
+name=Rocky Linux 8.10 - High Availability - Debuginfo
+baseurl=$baseurl1$cloudcontentdir$product/rocky-highavailability-debug-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-highavailability-debug-8.10.$basearch
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[powertools-debuginfo]
+name=Rocky Linux 8.10 - PowerTools - Debuginfo
+baseurl=$baseurl1$cloudcontentdir$product/rocky-powertools-debug-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-powertools-debug-8.10.$basearch
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[resilient-storage-debuginfo]
+name=Rocky Linux 8.10 - Resilient Storage - Debuginfo
+baseurl=$baseurl1$cloudcontentdir$product/rocky-resilientstorage-debug-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-resilientstorage-debug-8.10.$basearch
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-Sources.repo
+
+[lts-source]
+name=CIQ Rocky Linux 8.10 LTS - Source
+baseurl=$baseurl1$cloudcontentdir$product/rocky-lts-8.10.src,$baseurl2$cloudcontentdir$product/rocky-lts-8.10.src
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CIQ
+
+[baseos-source]
+name=Rocky Linux 8.10 - BaseOS - Source
+baseurl=$baseurl1$cloudcontentdir$product/rocky-baseos-8.10.source,$baseurl2$cloudcontentdir$product/rocky-baseos-8.10.source
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[appstream-source]
+name=Rocky Linux 8.10 - AppStream - Source
+baseurl=$baseurl1$cloudcontentdir$product/rocky-appstream-8.10.source,$baseurl2$cloudcontentdir$product/rocky-appstream-8.10.source
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+#[extras-source]
+#name=Rocky Linux 8.10 - Extras - Source
+#baseurl=$baseurl1$cloudcontentdir$product/rocky-extras-8.10.source,$baseurl2$cloudcontentdir$product/rocky-extras-8.10.source
+#gpgcheck=1
+#enabled=0
+#gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+#[plus-source]
+#name=Rocky Linux 8.10 - Plus - Source
+#baseurl=$baseurl1$cloudcontentdir$product/rocky-plus-8.10.source,$baseurl2$cloudcontentdir$product/rocky-plus-8.10.source
+#gpgcheck=1
+#enabled=0
+#gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[ha-source]
+name=Rocky Linux 8.10 - High Availability - Source
+baseurl=$baseurl1$cloudcontentdir$product/rocky-highavailability-8.10.source,$baseurl2$cloudcontentdir$product/rocky-highavailability-8.10.source
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[powertools-source]
+name=Rocky Linux 8.10 - PowerTools - Source
+baseurl=$baseurl1$cloudcontentdir$product/rocky-powertools-8.10.source,$baseurl2$cloudcontentdir$product/rocky-powertools-8.10.source
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+[resilient-storage-source]
+name=Rocky Linux 8.10 - Resilient Storage - Source
+baseurl=$baseurl1$cloudcontentdir$product/rocky-resilientstorage-8.10.source,$baseurl2$cloudcontentdir$product/rocky-resilientstorage-8.10.source
+gpgcheck=1
+enabled=0
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-Devel.repo
+
+[devel]
+name=Rocky Linux 8.10 - Devel WARNING! FOR BUILDROOT AND KOJI USE
+baseurl=$baseurl1$cloudcontentdir$product/rocky-devel-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-devel-8.10.$basearch
+gpgcheck=1
+enabled=0
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
+
+# Rocky-Plus.repo
+
+[plus]
+name=Rocky Linux 8.10 - Plus
+baseurl=$baseurl1$cloudcontentdir$product/rocky-plus-8.10.$basearch,$baseurl2$cloudcontentdir$product/rocky-plus-8.10.$basearch
+gpgcheck=1
+enabled=0
+countme=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-rockyofficial
